@@ -88,5 +88,6 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 ## Database
 |  |
 | ------- |
+| [0584-find-customer-referee](https://github.com/shreev2703/neetcode-submissions/tree/master/0584-find-customer-referee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/shreev2703/neetcode-submissions/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
