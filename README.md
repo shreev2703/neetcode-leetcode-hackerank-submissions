@@ -13,13 +13,20 @@ DSA, SQL, PANDAS, OOPS/LLD, SYSTEM DESIGN, AI/ML, ETC
 ## Hash Table
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/shreev2703/neetcode-submissions/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/shreev2703/neetcode-submissions/tree/master/0242-valid-anagram) |
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/shreev2703/neetcode-submissions/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/shreev2703/neetcode-submissions/tree/master/0242-valid-anagram) |
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/shreev2703/neetcode-submissions/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/shreev2703/neetcode-submissions/tree/master/0242-valid-anagram) |
+## Array
+|  |
+| ------- |
+| [0049-group-anagrams](https://github.com/shreev2703/neetcode-submissions/tree/master/0049-group-anagrams) |
 <!---LeetCode Topics End-->
