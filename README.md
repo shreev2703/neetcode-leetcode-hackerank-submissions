@@ -10,4 +10,16 @@ DSA, SQL, PANDAS, OOPS/LLD, SYSTEM DESIGN, AI/ML, ETC
 | [1068-product-sales-analysis-i](https://github.com/shreev2703/neetcode-submissions/tree/master/1068-product-sales-analysis-i) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/shreev2703/neetcode-submissions/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/shreev2703/neetcode-submissions/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
+## Hash Table
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/shreev2703/neetcode-submissions/tree/master/0242-valid-anagram) |
+## String
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/shreev2703/neetcode-submissions/tree/master/0242-valid-anagram) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/shreev2703/neetcode-submissions/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
