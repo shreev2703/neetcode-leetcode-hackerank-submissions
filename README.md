@@ -29,4 +29,9 @@ DSA, SQL, PANDAS, OOPS/LLD, SYSTEM DESIGN, AI/ML, ETC
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/shreev2703/neetcode-submissions/tree/master/0049-group-anagrams) |
+| [0238-product-of-array-except-self](https://github.com/shreev2703/neetcode-submissions/tree/master/0238-product-of-array-except-self) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/shreev2703/neetcode-submissions/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
